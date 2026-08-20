@@ -55,31 +55,7 @@ const ToolTipPage = () => {
   </ToolTip>
 </div>`;
 
-  const iconCode = `<div className="flex items-center gap-6">
-  <ToolTip text="Edit Profile">
-    <button className="p-3 rounded-full bg-gray-900 text-white">
-      ✏️
-    </button>
-  </ToolTip>
 
-  <ToolTip text="Delete Item">
-    <button className="p-3 rounded-full bg-red-500 text-white">
-      🗑️
-    </button>
-  </ToolTip>
-
-  <ToolTip text="Settings">
-    <button className="p-3 rounded-full bg-blue-500 text-white">
-      ⚙️
-    </button>
-  </ToolTip>
-
-  <ToolTip text="Notifications">
-    <button className="p-3 rounded-full bg-purple-500 text-white">
-      🔔
-    </button>
-  </ToolTip>
-</div>`;
 
   const propsData = [
     {
