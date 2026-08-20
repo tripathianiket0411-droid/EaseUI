@@ -14,56 +14,61 @@ import LayoutPage from "@/pages/components/LayoutPage";
 type Props = {};
 
 const AppRouter = ({}: Props) => {
-  const router = createBrowserRouter([
+  const router = createBrowserRouter(
+    [
+      {
+        path: "/",
+        element: <HomeLayout />,
+        children: [
+          {
+            index: true,
+            element: <HomePage />,
+          },
+          {
+            path: "components",
+            element: <ComponentLayout />,
+            children: [
+              {
+                path: "button",
+                element: <ButtonPage />,
+              },
+              {
+                path: "card",
+                element: <CardPage />,
+              },
+              {
+                path: "modal",
+                element: <ModalPage />,
+              },
+              {
+                path: "input",
+                element: <InputPage />,
+              },
+              {
+                path: "navbar",
+                element: <NavbarPage />,
+              },
+              {
+                path: "tooltip",
+                element: <ToolTipPage />,
+              },
+              {
+                path: "carousel",
+                element: <CarosoulPage />,
+              },
+              {
+                path: "layout",
+                element: <LayoutPage />,
+              },
+            ],
+          },
+        ],
+      },
+    ],
     {
-      path: "/",
-      element: <HomeLayout />,
-      children: [
-        {
-          index: true,
-          element: <HomePage />,
-        },
-        {
-          path: "components",
-          element: <ComponentLayout />,
-          children: [
-            {
-              path: "button",
-              element: <ButtonPage />,
-            },
-            {
-              path: "card",
-              element: <CardPage />,
-            },
-            {
-              path: "modal",
-              element: <ModalPage />,
-            },
-            {
-              path: "input",
-              element: <InputPage />,
-            },
-            {
-              path: "navbar",
-              element: <NavbarPage />,
-            },
-            {
-              path: "tooltip",
-              element: <ToolTipPage />,
-            },
-            {
-              path: "carousel",
-              element: <CarosoulPage />,
-            },
-            {
-              path: "layout",
-              element: <LayoutPage />,
-            },
-          ],
-        },
-      ],
-    },
-  ]);
+      basename: "/EaseUI",
+    }
+  );
 
   return <RouterProvider router={router} />;
 };
